@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>ÉLAN Concierge — Панель управления</title>
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="admin-layout">
+<header class="admin-nav">
+<div class="admin-brand">ÉLAN <span>CONCIERGE</span></div>
+<div class="admin-status">● LIVE DATABASE ACTIVE</div>
+</header>
+<main class="admin-content">
+<div class="admin-header-row">
+<h1 class="admin-title">Журнал записей</h1>
+<div class="admin-filters">
+<button class="filter-btn active" data-filter="all">Все</button>
+<button class="filter-btn" data-filter="today">Сегодня</button>
+<button class="filter-btn" data-filter="tomorrow">Завтра</button>
+<button class="filter-btn" data-filter="week">Неделя</button>
+</div>
+</div>
+<div class="admin-table-wrap">
+<table class="admin-table">
+<thead>
+<tr><th>№ БРОНИ</th><th>ДАТА/ВРЕМЯ</th><th>ГОСТЬ</th><th>ТЕЛЕФОН</th><th>УСЛУГА</th><th>МАСТЕР</th><th>ЦЕНА</th><th>СТАТУС</th><th>ДЕЙСТВИЯ</th></tr>
+</thead>
+<tbody id="appointments-tbody"></tbody>
+</table>
+</div>
+</main>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

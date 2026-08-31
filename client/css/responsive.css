@@ -1,0 +1,19 @@
+@media (max-width: 1200px) { .team-grid { grid-template-columns: repeat(2, 1fr); gap: 3rem 2rem; } }
+@media (max-width: 900px) {
+:root { --gutter-desktop: 2rem; }
+.nav-links, .nav-cta { display: none; }
+.footer-top { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.gallery-item:nth-child(n) { grid-column: span 12; aspect-ratio: 16/11; }
+.slots-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+:root { --gutter-desktop: 1.25rem; }
+.section-padding { padding: 5rem var(--gutter-desktop); }
+.team-grid { grid-template-columns: 1fr; }
+.service-item { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+.service-meta { text-align: left; }
+.footer-top { grid-template-columns: 1fr; }
+.booking-body { padding: 1.5rem; }
+.booking-header, .booking-footer { padding: 1.2rem 1.5rem; }
+.custom-cursor, .custom-cursor-follower { display: none !important; }
+}
